@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kayson Yu | Software engineering student</title>
+    <meta
+      name="description"
+      content="Jiacheng (Kayson) Yu, software engineering student in Brisbane. Full-stack work with TypeScript, React, Postgres and Cloudflare Workers."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="wordmark" href="#top">Kayson Yu</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Building full-stack products that hold up.</h1>
+        <p class="hero-text">
+          Software engineering student in Brisbane. I am currently working on a commerce and
+          boarding platform, and I care about the data model, the API and the deploy pipeline as
+          much as the interface.
+        </p>
+        <a class="button" href="#work">
+          See projects
+          <span aria-hidden="true">→</span>
+        </a>
+      </section>
+
+      <section class="skills" id="about" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul>
+              <li>TypeScript</li>
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Infrastructure</h3>
+            <ul>
+              <li>Cloudflare Workers</li>
+              <li>Docker</li>
+              <li>Postgres</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="work" aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Piggyway case study</h3>
+            <p>
+              Architecture, debugging and verification of a Next.js, Bun, Postgres and Cloudflare
+              Workers stack.
+            </p>
+            <a href="https://github.com/Kayson0325/piggyway-case-study">Read case study ↗</a>
+          </article>
+          <article class="card">
+            <h3>Reading list API</h3>
+            <p>
+              Hono and Drizzle over Postgres on Workers, with validation, tests and a Hyperdrive
+              connection to Neon.
+            </p>
+            <a href="https://github.com/Kayson0325/reading-list-api">View repository ↗</a>
+          </article>
+          <article class="card">
+            <h3>Workers practice</h3>
+            <p>
+              A JSON API Worker and a static asset Worker, both deployed from GitHub Actions on
+              every push.
+            </p>
+            <a href="https://github.com/Kayson0325/workers-practice">View repository ↗</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <p>Available for internships.</p>
+      <nav class="footer-links" aria-label="Contact">
+        <a href="https://github.com/Kayson0325">GitHub ↗</a>
+        <a href="mailto:yu04jia03cheng25@outlook.com">Email ↗</a>
+      </nav>
+    </footer>
+  </body>
+</html>
